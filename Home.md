@@ -1,5 +1,7 @@
 Welcome to _**Cardano on BigQuery**_
 
+Access the project on Google's BigQuery: [iog-data-analytics.cardano-mainnet](https://console.cloud.google.com/bigquery?project=iog-data-analytics&supportedpurview=project&ws=!1m4!1m3!3m2!1siog-data-analytics!2scardano_mainnet)
+
 This project has been arising from the needs to analyse on-chain data from [[Cardano]]'s blockchain.
 We run [[Db-sync]] to map the blockchain data to a relational model in PostgreSQL. Every _n_ hours (currently: two hours) we export and update these data on [[BigQuery]] via a defined [[Update process]].
 
