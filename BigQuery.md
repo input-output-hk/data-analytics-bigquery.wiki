@@ -1,4 +1,4 @@
-## Note
+## **ℹ** Note
 
 to start querying data, you need to have a Google project. In case you don’t yet have a Google project:
 
