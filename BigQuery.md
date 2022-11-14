@@ -1,3 +1,14 @@
+## Note
+
+to start querying data, you need to have a Google project. In case you don’t yet have a Google project:
+
+- login to the [Google Developer Console](https://console.cloud.google)
+- create a new project and activate the BigQuery API
+
+NB. If you don't query the dataset from your own project you'll be getting the error: "Access Denied: Project iog-data-analytics: User does not have bigquery.jobs.create permission in project iog-data-analytics."
+
+## About BigQuery
+
 According to its [official description](https://cloud.google.com/bigquery/docs/introduction)🔗, BigQuery is a fully managed enterprise data warehouse that helps to manage and analyze data with built-in features like machine learning, geospatial analysis, and business intelligence. BigQuery's serverless architecture allows using SQL queries to get the data you are looking for with zero infrastructure management.
 
 ## Motivation
