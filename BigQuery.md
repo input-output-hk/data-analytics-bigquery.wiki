@@ -29,6 +29,6 @@ Currently, the cost is $5 per terabyte (TB) of data queried. Find more informati
 
 There are several things you should note when working with this BigQuery project:
 
-* he data is fetched (updated) from [[Db-sync]] every two hours.
+* the data is fetched (updated) from [[Db-sync]] every two hours.
 * the data is only updated to approximately the last 20 blocks before the current block height in [[Db-sync]]. This is essential to prevent rollbacks of blocks in the case of chain forks.
 * the data is organized by epoch numbers. This allows limiting queries to one or several epochs worth of data, which results in a lower cost per query.
