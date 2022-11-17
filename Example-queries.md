@@ -48,3 +48,10 @@ FROM `cardano_mainnet.rel_stake_addr_hash` AS sa
 JOIN `cardano_mainnet.reward` AS r ON  sa.stake_addr_hash = r.stake_addr_hash 
 WHERE sa.stake_address = 'stake1...`
 ```
+
+#### Check the balance of an address<br>
+We can retrieve the total amount of Lovelaces that went "in" a specific address, as well as the total amount of Lovelaces that went "out". The difference of the two ("in" - "out") will give us the current balance of that address in Lovelaces. In order to do that one can use the `vw_address_balance` view:
+```SQL
+SELECT * FROM `iog-data-analytics.cardano_mainnet.vw_address_balance` 
+WHERE address = 'addr1zytzlanvlcyndv45pfdt1xwfhdd3z5jnv2cq0uq8k7xgs5kfstkuejhkhdyq429zndeq7zjdckzmuhl23y3mp3mz9w5abcdef'
+```
