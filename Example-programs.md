@@ -1,6 +1,6 @@
 # Query from a _go_ program
 
-Look at the code in [examples/simple_query_in_go/main.go](examples/simple_query_in_go/main.go)
+Look at the code in [examples/simple_query_in_go/main.go](../examples/simple_query_in_go/main.go)
 of a simple program in _go_ that sends a query to BigQuery and outputs the results received.
 
 As a demonstration, this program extracts data for the last block in the selected epoch.
