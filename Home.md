@@ -1,4 +1,4 @@
-**NB** This project is no longer maintained. It has moved here: https://github.com/Blockchain-Data-Analytics/Cardano_on_BigQuery/wiki
+<h1> NB. This project is no longer maintained. It has moved here: https://github.com/Blockchain-Data-Analytics/Cardano_on_BigQuery/wiki<h1>
 
 Welcome to _**Cardano on BigQuery**_
 
