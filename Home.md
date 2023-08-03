@@ -1,3 +1,5 @@
+**NB** This project is no longer maintained. It has moved here: https://github.com/Blockchain-Data-Analytics/Cardano_on_BigQuery/wiki
+
 Welcome to _**Cardano on BigQuery**_
 
 Access the project on Google's BigQuery: [iog-data-analytics.cardano-mainnet](https://console.cloud.google.com/bigquery?project=iog-data-analytics&supportedpurview=project&ws=!1m4!1m3!3m2!1siog-data-analytics!2scardano_mainnet)
